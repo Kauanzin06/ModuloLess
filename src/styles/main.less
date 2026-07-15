@@ -1,0 +1,79 @@
+@import 'variaveis.less';
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Roboto, sans-serif;
+    background-color: @corFundo;
+}
+
+header .container{
+    display: flex;
+    background-color: @corHeader;
+    padding: 18px;
+    justify-content: space-around;
+    .menu {
+        list-style: none;
+        display: flex;
+        
+        a{
+            color: @corFonte;
+            margin-right: 8px;
+            text-decoration: none;
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+section .container{
+    max-width: 100%;
+    h2 {
+        text-align: center;
+        background-color: @corSecundaria;
+        color: @corFonte;
+        padding: 10px;
+        margin-bottom: 6px;
+    }
+    
+    .products{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        list-style: none;
+        
+        .product-item {
+            max-width: 100%;
+            display: grid;
+            margin: 10px 12px ;
+            
+            justify-content: center;
+            align-items: center;
+            h4{
+                color: @corFonte;
+                font-weight: bold;
+            }
+            p{
+                font-size: 12px
+            }
+            .product-button{
+                background-color: @corLinks;
+                color: @corFonte;
+                text-align: center;
+                margin-top: 10px;
+                border-radius: 10px;
+                padding: 6px;
+                &:hover {
+                    background-color: rgb(68, 29, 2);
+                }
+            }
+        }
+    }
+}
+
